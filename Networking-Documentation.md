@@ -42,9 +42,11 @@ Mod NBT: `NbtCompound`
 
 Mod NBT should contain the following:
 
-- Mod Version (`version`) : Fabric Loader user friendly string
+- Mod Version (`version`) [`String`] : Fabric Loader user friendly string
 
-- Mod ID (`modid`): Mod identifier of the mod
+- Mod ID (`modid`) [`String`] : Mod identifier of the mod
+
+- Protocol version (`protocol_version`) [`int`] : Ledger protocol version
 
 ## Server to client
 
