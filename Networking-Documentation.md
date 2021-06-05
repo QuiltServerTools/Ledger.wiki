@@ -80,9 +80,7 @@ Channel: `ledger:handshake`
 
 Buf content:
 
-Version: `String` - Fabric loader user friendly string
+Protocol Version: `int` - Version of Ledger networking protocol. Latest version (Release 1.0.0) is `0`
 
 Mod allowed: `boolean`
-
-Reason for denial (0 means mod is allowed): `short`
 
