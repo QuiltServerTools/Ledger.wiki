@@ -1,1 +1,1 @@
-Welcome to the Ledger wiki!
+See here for wiki: https://quiltservertools.github.io/Ledger/latest/
